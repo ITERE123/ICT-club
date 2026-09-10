@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join / Contact — Nuru Digital Literacy &amp; ICT Club</title>
+<meta name="description" content="Reserve a seat in a Nuru Digital Literacy & ICT Club program, or get in touch with the team in Nairobi.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span>Nuru ICT Club<small>Digital Literacy · Nairobi</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="contact.html" aria-current="page">Join / Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Join / Contact</p>
+    <h1>Reserve a seat, or just say hi.</h1>
+    <p>Fill in the form and a coordinator will confirm your spot within two working days.</p>
+  </div>
+</div>
+
+<main id="main">
+  <div class="wrap layout">
+    <section aria-labelledby="formHeading">
+      <h2 id="formHeading" class="sr-only">Join the club form</h2>
+
+      <form class="form-card" id="joinForm" novalidate>
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="fullName">Full name <span class="req">*</span></label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+            <p class="error-msg" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="error-msg" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number <span class="hint">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="07XXXXXXXX">
+            <p class="error-msg" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="program">Program of interest <span class="req">*</span></label>
+            <select id="program" name="program" required>
+              <option value="" selected disabled>Choose a program</option>
+              <option value="basics">Computer &amp; Internet Basics</option>
+              <option value="coding">Intro to Coding</option>
+              <option value="safety">Cyber Safety &amp; Digital Citizenship</option>
+              <option value="other">Other / not sure yet</option>
+            </select>
+            <p class="error-msg" role="alert"></p>
+          </div>
+
+          <div class="field full" id="otherProgramWrap">
+            <label for="otherProgram">Tell us more</label>
+            <input type="text" id="otherProgram" name="otherProgram" placeholder="What are you hoping to learn?">
+            <p class="error-msg" role="alert"></p>
+          </div>
+
+          <div class="field full">
+            <label for="message">Message <span class="req">*</span></label>
+            <textarea id="message" name="message" maxlength="500" required
+              placeholder="Tell us a bit about yourself and what you'd like to get out of the program."></textarea>
+            <div class="char-count" id="msgCount">0 / 500</div>
+            <p class="error-msg" role="alert"></p>
+          </div>
+
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send request</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </div>
+      </form>
+
+      <div class="success-panel" id="successPanel" tabindex="-1">
+        <h2>Thanks, <span id="successName">friend</span> — you're on the list!</h2>
+        <p>A coordinator will reach out within two working days to confirm your seat.</p>
+        <button type="button" class="btn btn-outline dark" id="sendAnother">Send another message</button>
+      </div>
+    </section>
+
+    <aside class="sidebar" aria-labelledby="infoHeading">
+      <h2 id="infoHeading">Visit or Reach Us</h2>
+      <ul class="info-list">
+        <li>
+          <div>
+            <b>Address</b>
+            Kariokor Community Hall, Ngara Road, Nairobi
+          </div>
+        </li>
+        <li>
+          <div>
+            <b>Email</b>
+            <a href="mailto:hello@nuruictclub.org">hello@nuruictclub.org</a>
+          </div>
+        </li>
+        <li>
+          <div>
+            <b>Phone</b>
+            <a href="tel:+254700000000">+254 700 000 000</a>
+          </div>
+        </li>
+        <li>
+          <div>
+            <b>Session hours</b>
+            Tue–Sat, 9:00 AM–7:00 PM
+          </div>
+        </li>
+      </ul>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>Nuru ICT Club</h4>
+      <p style="color:var(--teal-light);max-width:36ch;">A volunteer-run digital literacy and ICT club based in
+        Nairobi, Kenya, teaching practical tech skills to youth and community members since 2021.</p>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="contact.html">Join / Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reach us</h4>
+      <ul>
+        <li><a href="mailto:hello@nuruictclub.org">hello@nuruictclub.org</a></li>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+        <li>Nairobi, Kenya</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> Nuru Digital Literacy &amp; ICT Club.</span>
+    <span>Built for our members, by our members.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

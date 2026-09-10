@@ -1,0 +1,57 @@
+<svg viewBox="0 0 800 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="netTitle netDesc">
+  <title id="netTitle">Network of connected community members</title>
+  <desc id="netDesc">Illustration of nodes joined by dotted paths, representing the club's community learning network, with three larger gold hub nodes representing trainers.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#12163a"/>
+      <stop offset="100%" stop-color="#1b1f3b"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="620" fill="url(#bgGlow)"/>
+
+  <!-- faint grid dots -->
+  <g fill="#3a3f66" opacity="0.35">
+    <circle cx="40" cy="40" r="1.6"/><circle cx="90" cy="40" r="1.6"/><circle cx="140" cy="40" r="1.6"/>
+    <circle cx="40" cy="90" r="1.6"/><circle cx="90" cy="90" r="1.6"/><circle cx="140" cy="90" r="1.6"/>
+    <circle cx="660" cy="520" r="1.6"/><circle cx="710" cy="520" r="1.6"/><circle cx="760" cy="520" r="1.6"/>
+    <circle cx="660" cy="570" r="1.6"/><circle cx="710" cy="570" r="1.6"/><circle cx="760" cy="570" r="1.6"/>
+  </g>
+
+  <!-- connection paths -->
+  <g fill="none" stroke="#0F8B8D" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 10" opacity="0.9">
+    <path d="M120,470 C220,380 260,340 210,220"/>
+    <path d="M210,220 C300,150 360,150 400,90"/>
+    <path d="M400,90 C470,140 520,150 610,180"/>
+    <path d="M610,180 C660,260 660,320 600,400"/>
+    <path d="M600,400 C540,460 470,470 400,520"/>
+    <path d="M400,520 C300,540 260,500 210,220"/>
+    <path d="M210,220 C170,300 150,340 120,470"/>
+    <path d="M400,90 C380,220 390,360 400,520"/>
+    <path d="M610,180 C500,240 440,300 400,520"/>
+  </g>
+
+  <!-- minor nodes -->
+  <g fill="#EAF6F6">
+    <circle cx="120" cy="470" r="7"/>
+    <circle cx="600" cy="400" r="7"/>
+    <circle cx="170" cy="330" r="5"/>
+    <circle cx="520" cy="260" r="5"/>
+    <circle cx="330" cy="470" r="5"/>
+  </g>
+
+  <!-- hub nodes (trainers) -->
+  <g>
+    <circle cx="210" cy="220" r="17" fill="#E3A008"/>
+    <circle cx="400" cy="90" r="17" fill="#E3A008"/>
+    <circle cx="610" cy="180" r="17" fill="#E3A008"/>
+    <circle cx="400" cy="520" r="17" fill="#E3A008"/>
+    <circle cx="210" cy="220" r="27" fill="#E3A008" opacity="0.25" filter="url(#soft)"/>
+    <circle cx="400" cy="90" r="27" fill="#E3A008" opacity="0.25" filter="url(#soft)"/>
+    <circle cx="610" cy="180" r="27" fill="#E3A008" opacity="0.25" filter="url(#soft)"/>
+    <circle cx="400" cy="520" r="27" fill="#E3A008" opacity="0.25" filter="url(#soft)"/>
+  </g>
+</svg>
